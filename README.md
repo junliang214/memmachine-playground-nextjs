@@ -246,3 +246,4 @@ Apache 2.0 - See LICENSE file for details
 ---
 
 **Powered by [MemMachine](https://github.com/memverge/memmachine)** 🧠
+# memmachine-playground-nextjs
